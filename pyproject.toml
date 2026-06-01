@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "web3guard"
+version = "1.0.0"
+description = "CLI tool to scan and revoke dangerous ERC-20 token approvals across EVM chains"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["web3", "security", "ethereum", "erc20", "defi", "cli"]
+dependencies = ["web3>=6.0.0", "click>=8.0.0", "rich>=13.0.0", "requests>=2.28.0"]
+
+[project.scripts]
+web3guard = "web3guard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/owiagent123-maker/web3guard"
